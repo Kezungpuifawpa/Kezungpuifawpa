@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kezungpuifawpa Diamond Generator</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 40px;
+    font-size: 2.5em;
+}
+
+.box {
+    margin: 40px auto;
+    padding: 30px;
+    width: 340px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+input[type=range] {
+    width: 100%;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #00c9ff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #92fe9d;
+}
+
+#result {
+    margin-top: 20px;
+    min-height: 40px;
+}
+
+.loading {
+    display: none;
+    margin-top: 20px;
+}
+
+.small {
+    margin-top: 20px;
+    font-size: 12px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<h1>💎 Kezungpuifawpa Diamond Generator 💎</h1>
+
+<div class="box">
+    <p>Select Diamonds:</p>
+
+    <input type="range" min="0" max="1000" value="500" id="slider">
+    <p><span id="value">500</span> 💎</p>
+
+    <button onclick="generate()">Generate</button>
+
+    <div class="loading" id="loading">
+        ⏳ Generating diamonds... please wait
+    </div>
+
+    <div id="result"></div>
+</div>
+
+<p class="small">School project demo website</p>
+
+<script>
+const slider = document.getElementById("slider");
+const value = document.getElementById("value");
+
+slider.oninput = function() {
+    value.innerText = this.value;
+}
+
+function generate() {
+    const loading = document.getElementById("loading");
+    const result = document.getElementById("result");
+
+    result.innerHTML = "";
+    loading.style.display = "block";
+
+    // ⏳ 5 second fake loading
+    setTimeout(() => {
+        loading.style.display = "none";
+
+        result.innerHTML = `
+            🎉 Process complete!<br><br>
+            <button onclick="goToSite()">Continue</button>
+        `;
+    }, 5000);
+}
+
+function goToSite() {
+    // 🔗 CHANGE THIS LINK TO YOUR SCHOOL WEBSITE
+    window.location.href = "https://www.pornhub.com/video/search?search=sit";
+}
+</script>
+
+</body>
+</html>
